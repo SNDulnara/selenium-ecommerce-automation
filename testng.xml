@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+
+<suite name="E-Commerce Automation Test Suite">
+
+    <test name="E-Commerce Tests">
+        <classes>
+            <class name="com.qaautomation.tests.LoginTest"/>
+            <class name="com.qaautomation.tests.ProductsTest"/>
+            <class name="com.qaautomation.tests.CartTest"/>
+            <class name="com.qaautomation.tests.CheckoutTest"/>
+        </classes>
+    </test>
+
+</suite>
+
+
